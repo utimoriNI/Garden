@@ -1,9 +1,6 @@
 ---
 tags:
   - 🎁Topic/Life
-  - 🎁Topic/Society
-  - 🎁Topic/Tech
-  - 🎁Topic/Illust
 title: 'Xユーザーの理間 高広（C105 月曜西な01a"Strangeness"）さん: 「今ふと思ったけど、「ある生成AIの出力を見て『すごい！これはもう専門家が要らなくなった！』と思ったら、それはあなたがその分野の専門家ではないことを意味している」てのは、かなりの分野やジャンルに普遍的に言えそうな気がする」 / X'
 source: https://x.com/Rima_tk/status/1862499521147912663
 author:
@@ -18,7 +15,7 @@ source_container:
 topic: []
 moc: []
 status: inbox
-cover: "https://pbs.twimg.com/profile_images/531693853812613120/q-WA5frx_400x400.png"
+cover: https://pbs.twimg.com/profile_images/531693853812613120/q-WA5frx_400x400.png
 ---
 **consist of**:: [[Life]]
 **consist of**:: [[Society]]
