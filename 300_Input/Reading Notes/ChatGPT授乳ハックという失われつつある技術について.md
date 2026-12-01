@@ -1,7 +1,5 @@
 ---
 tags:
-  - 🎁Topic/Life
-  - 🎁Topic/Society
   - 🎁Topic/Rhetoric
   - 🎁Topic/Omoro
 type: reading-note
