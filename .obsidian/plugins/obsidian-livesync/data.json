@@ -5,7 +5,7 @@
   "couchDB_USER": "",
   "couchDB_PASSWORD": "",
   "couchDB_DBNAME": "",
-  "liveSync": true,
+  "liveSync": false,
   "batchSaveInLiveSync": false,
   "syncOnSave": false,
   "syncOnStart": false,
@@ -17,7 +17,7 @@
   "minimumChunkSize": 20,
   "longLineThreshold": 250,
   "showVerboseLog": false,
-  "suspendFileWatching": false,
+  "suspendFileWatching": true,
   "trashInsteadDelete": true,
   "periodicReplication": false,
   "periodicReplicationInterval": 60,
@@ -29,7 +29,7 @@
   "idDerivationKey": "",
   "pathNormalizationVersion": 1,
   "usePathObfuscation": false,
-  "encryptInternalMetadata": true,
+  "encryptInternalMetadata": false,
   "doNotDeleteFolder": false,
   "resolveConflictsByNewerFile": false,
   "batchSave": false,
@@ -75,15 +75,15 @@
   "useDynamicIterationCount": false,
   "syncAfterMerge": false,
   "configPassphraseStore": "",
-  "encryptedPassphrase": "%$ggoCCYC07uf36a265/laR2dfHgu+OSYq9jdajwshJAybXH1BjoxJ3j+uHTkLi7oIZS5L1jMquJahzQdNpjuI1LLfNY8g8yKMfdcAylphkYtcFjU9UgweeNuvSmLSkCUpjMVTEw==",
-  "encryptedIdDerivationKey": "%$ggoCCYC07uf36a265/laR2dfHgu+OSYq9jdajwshJAzyDJ41Cc/rXRz6DSRAUcVwMdcR/2CdTygUgh4ueb+Yoj/prB7MTv9apWdm0tJtK/AdZQk5+vG+NwBi2ZfdsOCDldQUVXWQZlicMLGN5xRLEktyoWfdl5n0qhvUVTofpLu9b4GD7sRwmfiYZTHmXw/4bjsD3gcnJwSirOeg",
-  "encryptedCouchDBConnection": "%$ggoCCYC07uf36a265/laR2dfHgu+OSYq9jdajwshJAxs2/MdGG4iQLMhhF0IOCg4gO3Is7SrvhDKeK5iXcupqidqIJ1GaVma7fm0szDXQzRWQbLDRZzWQJ4f/m6gN1AVHtrCMOdn9c7H5jM5q92yFfgDDmiQV1/qHQS+4tOk/XBbZRsxzCU71wMsh59vxVV82sTU8gAm1iKfaLZKCLkg2/M0M/zm5D6He7z9Qa6D08gXEB2oGEqi8Ml3D0UlUgQna+ji+KMFpTx/zF6xvn/4E94a/YSI7dYQi+JZB8X6VviKrR8254GyMuSQPCWo905VjCulYSSj9j2n8Ot7JhjsK+WPjnH+ygFGMqOi7aqFSyDLhQp5bw8d1+qz1l+XHr4AMsMFBESOkgON8vWfrCWey+X30vCl9NlY4hxBt9gItOnktUOgTDn6DzYj3ZsCWLIKMhG5HJd78MSmzHKNsc2YzOfiqFG2NsjxJyULQizEDYjnZaTJSKXJwCge8f8nv+1Gt2VqlLKVcGQ=",
+  "encryptedPassphrase": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQzlnP1XfUl+2gpy9JUZOfVbUOHzYM7oW2I05Jd5Pevm5SnwLiSD59BqfOGguDHN7ywz285jeShf0g5uHw1ZXo6LXMoocg==",
+  "encryptedIdDerivationKey": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQxHZWMmYI9AIHhcOTfKriHJ+TAYtFgZQtgetIhZWL2SA2c0wBfWrV9c1qtAoo0QiJK35je5xpq00FoHO6vlcd7MMYSw97cmzJ5bCEvr3CoO7ia5kYGulMGuSPt9XVA8r4yJEUvV7zcJzAterdNq/nedJH0J14W7pO6FT/5Z",
+  "encryptedCouchDBConnection": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQwJmmns3FP0L3YPg5iA9IHyGmFGt9mTdWcoB8BzRvazww6g3i115RqU3GEDsAJM6lJ8JqYy8SAgSfIzpTHf0DIHiXapzsyBCbgBYB2P1vnZ2nuwbX+PLUMkcfcl3pBeVbQD3hpPG0SRa6xMh0A4ZCrobW4CMnm9eRJzHU8h8kwccLHW463KmmGELGq1JbfpUerdUMgiqSjA6RhiOGnQo2pA19OlkS1qmT+dJVQ6181bfu1FHMgPrPvJUdTknpspdq/gAzyl6hroKNC1Bd0d7ftVj+Rd+e+i9cpjd7IZ2JtI9uXfTTW6Ttwgt/zdQBbiIrDi2dtp66D8OJ1R7VzckqyHi6AyzkcKQxjfFnKs5X19r6/jTxd6scGdCixG0/NqKfGkGOrH7w7+dd6VRHpXv4XyyqwLpFph6oq9BXODLZ/WqMBSvCJBnilFk1lAxkdDkr4Lz8KUKIB1aHnjfIw3YRCchV5+7V66WuQ=",
   "permitEmptyPassphrase": false,
   "remoteConfigurations": {
     "remote-mxd8y3y3-v9yp38": {
       "id": "remote-mxd8y3y3-v9yp38",
       "name": "CouchDB desktop-vj0hfhg.tailb9ac51.ts.net",
-      "uri": "%$ggoCCYC07uf36a265/laR2dfHgu+OSYq9jdajwshJAxeEK/HkhvXCxl5IX8RtKPgZ7/Hy8xHQLMJchUBDvN5NkU66v10nfEJ57Rqn4tYa00lculCK5S5zqJXC+KoJfnCzVbDWruY6tHRoJ+W2k/Ibiw7JTrExIQ2G+NyQ28N0sOPKhUj/f5rHTizUOLWSeay/Sa87QXg8M5PlvEA/IP5DM+xCCEk",
+      "uri": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQyhMkWSrNzpWizguIz04+HCWts4cIlCRCwAiEz26yqNaIG7AM0puSIvR9Ev5MBuu5A/usz/9w4UaAKNm8MQq66H5wdfRKSMvEP1veGdZEQPNgyMwpa0v0kp8Dcsm561fYFc6EOHAqSe3bF950lNwlhs4zqFXtMuYHOWvlG+lQiMOq0J22BQ",
       "isEncrypted": true
     }
   },
@@ -98,7 +98,7 @@
   "concurrencyOfReadChunksOnline": 40,
   "minimumIntervalOfReadChunksOnline": 50,
   "hashAlg": "xxhash64",
-  "suspendParseReplicationResult": false,
+  "suspendParseReplicationResult": true,
   "doNotSuspendOnFetching": false,
   "useIgnoreFiles": false,
   "ignoreFiles": ".gitignore",
@@ -184,5 +184,5 @@
   "syncInternalFileOverwritePatterns": "",
   "useOnlyLocalChunk": false,
   "maxMTimeForReflectEvents": 0,
-  "tweakModified": 1796653541550
+  "tweakModified": 1796653581405
 }
