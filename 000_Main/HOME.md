@@ -10,10 +10,6 @@ cssclasses:
 ===
 ![[Permanent Note候補.base]]
 
-
-
-![[無題のファイル.base | h-450]]
-
 ### 作業ログ
 
 ```query

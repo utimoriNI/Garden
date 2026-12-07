@@ -1,0 +1,38 @@
+filters:
+  and:
+    - file.inFolder("800_Project/目標達成システム")
+    - file.ext == "md"
+formulas:
+  days_left: if(期限, (date(期限) - today()).days, "")
+properties:
+  file.name:
+    displayName: 名前
+  note.status:
+    displayName: 状態
+  note.期限:
+    displayName: 期限
+  formula.days_left:
+    displayName: 期限まで(日)
+views:
+  - type: cards
+    name: 目標リスト
+    filters:
+      and:
+        - file.inFolder("800_Project/目標達成システム/目標")
+        - status != "完了"
+    order:
+      - file.name
+      - status
+      - 期限
+  - type: table
+    name: 目標（状態別）
+    filters:
+      and:
+        - file.inFolder("800_Project/目標達成システム/目標")
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - 期限
+      - formula.days_left
