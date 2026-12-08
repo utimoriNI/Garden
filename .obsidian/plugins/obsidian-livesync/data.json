@@ -16,7 +16,7 @@
   "versionUpFlash": "",
   "minimumChunkSize": 20,
   "longLineThreshold": 250,
-  "showVerboseLog": false,
+  "showVerboseLog": true,
   "suspendFileWatching": false,
   "trashInsteadDelete": true,
   "periodicReplication": false,
@@ -75,15 +75,15 @@
   "useDynamicIterationCount": false,
   "syncAfterMerge": false,
   "configPassphraseStore": "",
-  "encryptedPassphrase": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQx17NnxdoowPbtI3atwTUoGaNVUSXFle+NlDAMz27so3kI0mTbPIu76Hi7chZlU5ev6mEl8VCiClENRXOmrIYf7BBDRqw==",
-  "encryptedIdDerivationKey": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQynewqG9IiLgD4bcv20CXx5/HaaAGHgtoW6rbizObiz+oBy/yqf7tYC7DYS84RWTdDBmRCbm8STbEupNUvvm8T/UjTJ/8WMDK3gkBiU3npsM/Xl6rvUEvBiNabu61I81p575LYhjPVekXsZOU1GPsaHyDmcJPM/yiQmHY8C",
-  "encryptedCouchDBConnection": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQy8kc9liA9m1bNZFuri9On7mmHmJpe/IE0njmqvOAZBRkhlqojtVXpSU2ulSMXsHctZSdmuMzTNNlL5t3QVQi7C6ajkMgnl5eNKE17YVLZiTMyjx5koIJcO1M7y58fJci16g9i4gzYpLuHUIASzbVMkSeTiKzJI613wwSu5a5Mt7APgtmGVcdyLe11/7AT7owtKHgEllupEWYY+DvZ+SaFFipQ7cuXvJw5ZFT0ZKQvKIICym8aNWG8x1UREtn8U4Bf5ci0Z0hFcTfD1ZMIIQiYcMYiOoFLnmKAm5J+cLQ62qT/fNscUAhjcolps4Q9Dm7qGJMJyAU3XxNgv4LsnLqgDtsmk1HSCWccYjNkdF7dNPMrXYyzd9N3+xSlT7oz54ocjozBDlOd+a95OSjJ7rqEJh483R2mTyvdYvpKrDvOLMUCLJWX44NVZQGhoGIvoV7hfzbL1NuW5nOv0MKFo4zKgXM10nKPPuiw=",
+  "encryptedPassphrase": "%$vj2Iys0ybnyC8l7HDCME81j59epYuUjynLDS6Irttbcv47eHFHlyAiVDeBxkFWpYddqiHSDd1U5GmDmR/RvYsoDz0CTLNHiaYrQ0O7yjj5ADRSAPEYTYPk0tsIqJIgI1q+St7g==",
+  "encryptedIdDerivationKey": "%$vj2Iys0ybnyC8l7HDCME81j59epYuUjynLDS6IrttbcKBLG9AsXO8/27NOglWb3fdSGTMCks1RR5zx33UsgBbXzhr7Yhhyt84Q1OGi9XARL+oFnAMdoS7wx4uk7MKvV3KyoRwCfu97Nf427iZEN0gs3Cv/0rnpzfFuK7wAQbt2PTOPGJgbF0a+tCi9DiiNFOHoEiNzWKdHK5so+v",
+  "encryptedCouchDBConnection": "%$vj2Iys0ybnyC8l7HDCME81j59epYuUjynLDS6IrttbcsjkeNlR9awAUt5IxEx94dHI/+W9tNbieoXHDeIxAGqA2DoiYi6Xc7338IJA7O9A6Q7b+qpYHGc42Wtz6ISjC0KnKouV0evPTeJiK1Nn/FqYJpbXSQNs5miUNAfBaj7x/K3nK37us8rj/bEHLfLTXmATZXITACBnk3KjFjvRxhxkGR/OgnxIdNLGDGDWvZAi50YKXgLrqbcmT6GszY5u9otkcH4fYgXjvCuxm53mJhYSy7j7epx/te5PLhc0T8m8tX7rH2XqbfBrErr0+RyswMRKd8SZ8AelPKanStOmpXDyk8xHW913VwIXxM8GtWwB/PsXLrJZkQyiMn5CSvLcofYLGa/ebAP9rvPOZ2kZZdQPhxw123/mixmk/jzWgbhUQOKVp55Za0L+Oz8ygI0/IKDVsSENk1zSZD7BWyF8ZWVjt76/awDDOZLqZrW+lIKOLq3sQT9XA3O3/5HRZrLI80DOxnqkNutPI=",
   "permitEmptyPassphrase": false,
   "remoteConfigurations": {
     "remote-mxd8y3y3-v9yp38": {
       "id": "remote-mxd8y3y3-v9yp38",
       "name": "CouchDB desktop-vj0hfhg.tailb9ac51.ts.net",
-      "uri": "%$WSZ04I44ILSEI++vKn2uOxN6p+qE0NIjP7ybnzJmuQw5hGUWyXrjUfRJ1kH8+YrNq2wmHhtxbMmrpBDuXnh9vy3LnM/NhnHtBR9ygmnA/UGDl089mubMxZ9vioBjyELaoAkf9vIOvTHkCVw9RKAGVJVx+Sofqi4g7FnCfD9GaHeo8IPr/onTcHWc9V+mQV7YSgZCaRJfAr8aGPLPJRqXpNFvuuXY",
+      "uri": "%$vj2Iys0ybnyC8l7HDCME81j59epYuUjynLDS6Irttbd2kLreXWXPFlcRCztmBw4OT9+W8TmNbL6WlTGJQ+fRNJhpc+Zq+Ik6gGkXPqIoflmu4Z5yYk4xVgmh5pkIvyuW54MvdQ+fAVCOf8o4tkRF+XHKPMHMSW8/vdL/KJjOhTNP3SewohEXuHF5DC0J1V2brpayHS8Dy7vi1v4+12llG9CThQEL",
       "isEncrypted": true
     }
   },
